@@ -25,7 +25,7 @@ public:
         a[++n]=x;
         
     }
-    //打印
+    //打印1
     void print(){
         int i;
         for(i=1;i<=n;i++){
